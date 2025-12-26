@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-container {
+    background-Color: #21396c;
+    height: 100vh;
+}
+
+.hello {
+    color: white;
+    font-family: "Roboto";
+}
+
+.jane {
+    color: white;
+    font-family: "Roboto";
+    font-size: 25px;
+}
+
+.sub-container {
+    background-color: #ffffff;
+    height: 100vh;
+    border-radius: 30px;
+}
+
+.heading {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 20px;
+    text-align: center;
+    padding-top: 30px;
+    font-weight: 600;
+}
+
+.form {
+    background-color: #e4e7eb;
+    margin: 20px;
+    border-radius: 30px;
+    height: 35vh;
+    padding: 25px;
+}
+
+.sitename {
+    color: #7b8794;
+    font-size: 12px;
+    font-family: "Roboto";
+    font-weight: 600;
+}
+
+.siteurl {
+    color: #7b8794;
+    font-size: 12px;
+    font-family: "Roboto";
+    font-weight: 600;
+}
+
+.input {
+    border-color: #cbd2d9;
+    border-width: 1px;
+    border-radius: 5px;
+    height: 35px;
+}
+
+.button {
+    background-color: #21396c;
+    color: white;
+    font-family: "Roboto";
+    font-size: 15px;
+    border-radius: 5px;
+    height: 35px;
+    width: 80px;
+
+}
+
+.unordered-list {
+    background-color: #e4e7eb;
+    margin: 20px;
+    border-radius: 30px;
+
+    padding: 25px;
+}
